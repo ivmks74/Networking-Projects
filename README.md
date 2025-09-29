@@ -2,8 +2,8 @@
 
 This repository documents my **networking journey** as part of my learning path toward becoming a **SOC Analyst (Level 1)**.  
 
-I am not aiming to become a full networking engineer — instead, my goal is to build a **strong foundation** of networking concepts that directly help in **cybersecurity and SOC investigations**.  
-That means I focus deeply on the essentials and keep other topics only at a basic/awareness level.  
+My approach is to build a **strong foundation** of networking concepts that directly support **cybersecurity and SOC investigations**.  
+I focus deeply on the essentials while keeping some topics at an awareness level — enough to recognize them in real-world scenarios.  
 
 ---
 
